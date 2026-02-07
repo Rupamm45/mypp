@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  text-align: center;
+}
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+   
+  justify-content: center;
+  align-items: center;
+   text-align: center;
+
+}
+
+.main-img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+
+ .buttons button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+   margin-left: 0;
+  cursor: pointer;
+ 
+
+}
+
+#yesBtn {
+  background: #ff3366;
+  color: white;
+  margin:auto;
+  
+  
+}
+
+#noBtn {
+  background: white;
+ 
+  color: #ff3366;
+  margin-left: auto;
+   position:absolute;  
+} 
+
+.proposal {
+  animation: fadeIn 2s ease;
+}
+
+.hearts {
+  font-size: 30px;
+  margin-top: 20px;
+  animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+@media (max-width: 768px) {
+
+  .container,
+  .proposal {
+    padding: 25px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .buttons button {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .main-img,
+  .proposal-img {
+    width: 150px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
